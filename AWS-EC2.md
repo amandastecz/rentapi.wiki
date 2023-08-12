@@ -28,4 +28,4 @@ EC2 is a core component of Amazon Web Services (AWS), which is a comprehensive c
 1. [Nodejs](https://github.com/nodesource/distributions)
 2. [Docker](https://docs.docker.com/engine/install/ubuntu/)
 3. [Docker-compose](https://docs.docker.com/compose/install/)
-4. Yarn: `npm install yarn --global`
+4. Yarn: `npm install --global yarn`
