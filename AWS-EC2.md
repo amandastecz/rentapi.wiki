@@ -13,3 +13,13 @@ EC2 is a core component of Amazon Web Services (AWS), which is a comprehensive c
 ### How to access the instance
 1. Click on `Connect` within the instance
 2. Click on `Client SSH` and follow the AWS instructions
+3. After connecting, create a sudo user within the instance with `sudo adduser app-username` and a password.
+4. Define the user as root `sudo usermod -aG sudo app-name-here`
+5. Acess as the user with `sudo su - app-username`
+6. The strategy adopted was to receive all the ssh keys from the user's who want access the instance, so, to setup it, you must to:
+* In the instance, create a folder with `mkdir .shh` and give permission `chmod 700 .ssh` to read, write and open the dir
+* Go into the .ssh folder `cd .ssh` and create a file `touch authorized_keys`
+* Insert into this file the ssh public key from where you want to get access
+* In your local computer, generate the public ssh key (id_rsa.pub) typing `ssh-keygen`, copy the value with `cat id_rsa.pub`, and insert it into the instance's file with `cat >> autorized_keys <the_value>`
+* To test if everything goes well, type on your local computer `ssh app-username@ip-public-address-of-your-ec2` (see the ip on AWS dashboard)
+
