@@ -29,3 +29,9 @@ EC2 is a core component of Amazon Web Services (AWS), which is a comprehensive c
 2. [Docker](https://docs.docker.com/engine/install/ubuntu/)
 3. [Docker-compose](https://docs.docker.com/compose/install/)
 4. Yarn: `npm install --global yarn`
+
+## Cloning the repository into the EC2 instance
+1. Create a ssh key in EC2
+2. Add this public ssh key in Github SSH Keys
+3. Now you are able to clone the repo in your EC2
+4. Now you can install the dependencies `yarn` and build the application `yarn build`
