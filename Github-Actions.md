@@ -12,17 +12,18 @@ By defining workflows through YAML files, it automates diverse tasks triggered b
 4. Configure a secret to the IP of the instance, as `SSH_HOST`
 5. Configure a secret to the sudo user of the instance, as `SSH_USER`
 6. Configure a secret to the ssh port of the instance, as `SSH_PORT`
+7. [ISSUE SOLVE PROBLEM] Add this line into the `ssdh_config` file located at `/etc/ssh/sshd_config` on your remote host:
 
-{% hint style="info" %}
-**Info hints** are great for showing general information, or providing tips and tricks.
-{% endhint %}
-_Apple boy issue
-adicionar a seguinte linha
+```shell
 PubkeyAcceptedKeyTypes=+ssh-rsa
-ao arquivo sshd_config localizado em /etc/ssh/sshd_config do seu host remoto e tentar ver se resolve o problema.
+```
 
-Obs: depois de adicionar a instrução ao arquivo, reinicie o serviço do ssh no host.
-sudo systemctl restart sshd_
+After adding the instruction to the file, restart the ssh service on the host:
+```
+sudo systemctl restart sshd
+```
+
+[See more about this issue here.](https://github.com/appleboy/ssh-action/issues/157)
 
 ![image](https://github.com/amandastecz/rentapi/assets/26572310/c242a0d9-f289-495a-b69a-f66b5da136ca)
 
