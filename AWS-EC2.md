@@ -19,7 +19,13 @@ EC2 is a core component of Amazon Web Services (AWS), which is a comprehensive c
 6. The strategy adopted was to receive all the ssh keys from the user's who want access the instance, so, to setup it, you must to:
 * In the instance, create a folder with `mkdir .shh` and give permission `chmod 700 .ssh` to read, write and open the dir
 * Go into the .ssh folder `cd .ssh` and create a file `touch authorized_keys`
+* Give permission to the file created `sudo chmod 600 authorized_keys`
 * Insert into this file the ssh public key from where you want to get access
 * In your local computer, generate the public ssh key (id_rsa.pub) typing `ssh-keygen`, copy the value with `cat id_rsa.pub`, and insert it into the instance's file with `cat >> autorized_keys <the_value>`
-* To test if everything goes well, type on your local computer `ssh app-username@ip-public-address-of-your-ec2` (see the ip on AWS dashboard)
+* To test if everything goes well, type on your local computer `ssh app-username@ip-public-address-of-your-ec2` (see the ip on AWS dashboard), you must access the instance through your local computer
 
+## What install on the EC2 instance
+1. [Nodejs](https://github.com/nodesource/distributions)
+2. [Docker](https://docs.docker.com/engine/install/ubuntu/)
+3. [Docker-compose](https://docs.docker.com/compose/install/)
+4. Yarn: `npm install yarn --global`
