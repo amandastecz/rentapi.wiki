@@ -24,7 +24,7 @@ EC2 is a core component of Amazon Web Services (AWS), which is a comprehensive c
 * In your local computer, generate the public ssh key (id_rsa.pub) typing `ssh-keygen`, copy the value with `cat id_rsa.pub`, and insert it into the instance's file with `cat >> autorized_keys <the_value>`
 * To test if everything goes well, type on your local computer `ssh app-username@ip-public-address-of-your-ec2` (see the ip on AWS dashboard), you must access the instance through your local computer
 
-## What install on the EC2 instance
+## What install within the EC2 instance
 1. [Nodejs](https://github.com/nodesource/distributions)
 2. [Docker](https://docs.docker.com/engine/install/ubuntu/)
 3. [Docker-compose](https://docs.docker.com/compose/install/)
